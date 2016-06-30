@@ -1,4 +1,4 @@
-# 使用说明
+### 使用说明
 - [安装 CIZE](install)
 - [认识 cizefile.js](cizefile)
 - [基本对象：server、project、job](objects)
@@ -10,6 +10,6 @@
 - [通过其它 Job 触发的 Job](by)
 - [编写一个扩展](plugin)
 
-# 常用扩展
+### 常用扩展
 - [Gitlab](gitlab)
 - [Github](github)
