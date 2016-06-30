@@ -8,6 +8,7 @@
 - [多个子任务「并行」的 Job](parallel)
 - [定时触发的 Job](cron)
 - [通过其它 Job 触发的 Job](by)
+- [Shadow Job](shadow)
 - [编写一个扩展](plugin)
 
 ### 常用扩展
